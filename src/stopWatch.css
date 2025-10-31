@@ -1,0 +1,44 @@
+.stop-watch {
+    margin-top: 1rem;
+    border: 2px solid white;
+    padding: 10px;
+    border-radius: 20px;
+    text-align: center;
+}
+.controls {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 10px auto;
+}
+.stop-watch h1 {
+    font-size: 2.5rem;
+    font-family: 'Courier New', Courier, monospace;
+}
+.display-time {
+    font-size: 3.5rem;
+    font-family: 'Courier New', Courier, monospace;
+}
+.controls button {
+    padding: 0.5rem;
+    width: 30%;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 10px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    font-size: 1rem;
+    color: white;
+    transition: all 0.5s;
+}
+.start-button {
+    background: rgba(3, 243, 3, 0.4);
+}
+.stop-button {
+    background: rgba(243, 3, 3, 0.4);
+}
+.reset-button {
+    background: rgba(3, 175, 243, 0.4);
+}
+.controls button:hover {
+    color: white;
+    background: rgba(255, 196, 0, 0.5);
+}
